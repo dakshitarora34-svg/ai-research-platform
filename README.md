@@ -12,7 +12,7 @@
 
 **Docly** is a production-grade, highly scalable, and secure SaaS platform designed for AI-powered document analysis, multi-document synthesis, scientific citation generation, AI content detection, automated presentation design, and conversational RAG (Retrieval-Augmented Generation).
 
-Built with **Next.js 15**, **React 19**, **FastAPI (Python 3.11+)**, **PostgreSQL with `pgvector`**, **Qdrant**, **Celery + Redis**, and **Google Gemini 1.5 Pro/Flash**, the platform provides researchers, software engineers, and enterprise analysts with state-of-the-art document intelligence.
+Built with **Next.js 15**, **React 19**, **FastAPI (Python 3.11+)**, **PostgreSQL with `pgvector`**, **Qdrant**, **Celery + Redis**, and **Google Gemini 1.5 Pro/Flash**, the platform provides researchers, software engineers, and enterprise analysts with state-of-the-art document intelligence. Developed by the team of Arpit Mahajan, Dakshit Arora, Devanshu Thakur, Mannat Sharma
 
 ---
 
